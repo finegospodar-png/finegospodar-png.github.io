@@ -165,6 +165,7 @@
         .poster-item { flex: 1; min-width: 250px; max-width: 400px; border-radius: 12px; overflow: hidden; border: 2px solid #ff8c00; box-shadow: 0 0 20px rgba(255,140,0,0.3); transition: transform 0.2s; }
         .poster-item:hover { transform: scale(1.02); }
         .poster-item img { width: 100%; display: block; cursor: pointer; }
+        .poster-item.poster-promo { border-radius: 16px; border: 1px solid #555; box-shadow: 0 8px 24px rgba(0,0,0,0.55); }
         .social-btns { display: flex; gap: 15px; justify-content: center; flex-wrap: wrap; margin-top: 20px; }
         .btn-tiktok { background: #000; color: #fff; border: 2px solid #ff0050; padding: 14px 30px; border-radius: 25px; text-decoration: none; font-weight: 700; font-size: 1em; transition: all 0.2s; }
         .btn-tiktok:hover { background: #ff0050; }
@@ -794,6 +795,9 @@
             </div>
             <div class="poster-item">
                 <img src="foto40.jpg" alt="Акція" onclick="openImg(this.src)" loading="lazy">
+            </div>
+            <div class="poster-item poster-promo">
+                <img src="poster.png" alt="Постер акції" onclick="openImg(this.src)" loading="lazy">
             </div>
         </div>
         <p style="color:#aaa;">Більше пропозицій у наших соцмережах:</p>
