@@ -8,17 +8,17 @@
 <meta name="keywords" content="магазин інструментів Самбір, бензопила, мотокоса, генератор, ремонт інструменту, прокат обладнання, Файний Господар">
 <meta property="og:title" content="Файний Господар — Магазин інструментів Самбір">
 <meta property="og:description" content="Продаж, ремонт та прокат бензо- і електроінструменту. Самбір, вул. Івана Франка 89. ☎ 096 450 2734">
-<meta property="og:image" content="https://finegospodar-png.github.io/logo.jpg">
+<meta property="og:image" content="https://finegospodar-png.github.io/NYlogo.jpg">
 <meta property="og:url" content="https://finegospodar-png.github.io">
 <meta property="og:type" content="website">
   <link rel="canonical" href="https://finegospodar-png.github.io/">
-<link rel="icon" href="logo.jpg">  
+<link rel="icon" href="NYlogo.jpg">  
  <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "HardwareStore",
   "name": "Файний Господар",
-  "image": "https://finegospodar-png.github.io/logo.jpg",
+  "image": "https://finegospodar-png.github.io/NYlogo.jpg",
   "url": "https://finegospodar-png.github.io",
   "telephone": "+380964502734",
   "address": {
@@ -69,11 +69,11 @@
         .nav-mobile.open { display: flex; }
 
         header { position: relative; padding: 80px 20px 60px; text-align: center; overflow: hidden; min-height: 420px; display: flex; flex-direction: column; align-items: center; justify-content: center; margin-top: 55px; }
-        .header-bg { position: absolute; top: 0; left: 0; width: 100%; height: 100%; background-image: url('logo.jpg'); background-size: cover; background-position: center; filter: blur(8px) brightness(0.25); transform: scale(1.1); z-index: 0; }
+
         .sparks { position: absolute; top: 0; left: 0; width: 100%; height: 100%; z-index: 0; pointer-events: none; overflow: hidden; }
         .spark { position: absolute; width: 4px; height: 4px; background: #ff8c00; border-radius: 50%; animation: spark 3s infinite; opacity: 0; }
         .header-content { position: relative; z-index: 1; }
-        .header-logo { height: 150px; display: block; margin: 0 auto 15px; filter: drop-shadow(0 0 20px rgba(255,140,0,0.8)); animation: fadeInDown 1s ease both; }
+        .header-logo { max-height: 150px; width: auto; object-fit: contain; display: block; margin: 0 auto 15px; filter: drop-shadow(0 0 20px rgba(255,140,0,0.8)); animation: fadeInDown 1s ease both; }
         .header-title-line1 { font-family: 'Montserrat', sans-serif; font-weight: 300; font-size: 1.2em; color: #aaa; letter-spacing: 12px; text-transform: uppercase; animation: fadeInDown 1s ease forwards; margin-bottom: 5px; }
         .header-title-line2 { font-family: 'Bebas Neue', sans-serif; font-size: 7em; color: #ff8c00; letter-spacing: 6px; line-height: 1; text-shadow: 0 0 30px rgba(255,140,0,0.5), 3px 3px 20px rgba(0,0,0,0.8); animation: fadeInDown 1s ease 0.3s both; }
         .header-title-line3 { font-family: 'Bebas Neue', sans-serif; font-size: 4em; color: #fff; letter-spacing: 10px; line-height: 1; text-shadow: 3px 3px 20px rgba(0,0,0,0.8); animation: fadeInDown 1s ease 0.6s both; margin-bottom: 10px; }
@@ -211,6 +211,48 @@
             .delivery-block { flex-direction: column; text-align: center; }
         }
     </style>
+    <!-- Падаючий сніг -->
+    <style>
+        #snow-container {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 1;
+            overflow: hidden;
+        }
+        .snowflake {
+            position: absolute;
+            top: -10px;
+            color: #fff;
+            font-size: 1em;
+            opacity: 0.8;
+            user-select: none;
+            will-change: transform;
+            animation: snow-fall linear infinite;
+        }
+        @keyframes snow-fall {
+            0% {
+                transform: translateY(-10px) translateX(0) rotate(0deg);
+                opacity: 0.9;
+            }
+            25% {
+                transform: translateY(25vh) translateX(-25px) rotate(90deg);
+            }
+            50% {
+                transform: translateY(50vh) translateX(20px) rotate(180deg);
+            }
+            75% {
+                transform: translateY(75vh) translateX(-15px) rotate(270deg);
+            }
+            100% {
+                transform: translateY(105vh) translateX(30px) rotate(360deg);
+                opacity: 0.3;
+            }
+        }
+    </style>
 </head>
 <body>
 
@@ -240,10 +282,11 @@
 </nav>
 
 <header id="top">
-    <div class="header-bg"></div>
+
+    <video src="video.mp4" autoplay loop muted playsinline style="position:absolute; top:0; left:0; width:100%; height:100%; object-fit:cover; z-index:0; opacity:0.4;"></video>
     <div class="sparks" id="sparks"></div>
     <div class="header-content">
-        <img src="logo.jpg" alt="Файний Господар" class="header-logo">
+        <img src="NYlogo.jpg" alt="Файний Господар" class="header-logo" style="max-height: 150px; width: auto; object-fit: contain;">
         <div class="header-title-line1">магазин — сервіс</div>
         <div class="header-title-line2">ФАЙНИЙ</div>
         <div class="header-title-line3">ГОСПОДАР</div>
@@ -492,8 +535,16 @@
     <p style="text-align:center; color:#aaa; margin-bottom:20px;">Щойно надійшло на склад</p>
     <div style="display:flex; gap:15px; flex-wrap:wrap; justify-content:center;">
         <div style="background:#2d2d2d; border-radius:10px; padding:15px; width:200px; text-align:center; border:1px solid #444;">
-            <img src="tool42.png" alt="Пилка акумуляторна Gartner GCS-16-2BL Kit" style="width:100%; height:140px; object-fit:contain; margin-bottom:10px; border-radius:6px;" loading="lazy">
-            <div style="color:#fff; font-size:0.9em; margin-bottom:10px;">Пилка акумуляторна Gartner GCS-16-2BL Kit</div>
+            <img src="FotoV.jpg" alt="Ланцюг (V-подібний)" style="width:100%; height:140px; object-fit:contain; margin-bottom:10px; border-radius:6px;" loading="lazy">
+            <div style="color:#fff; font-size:0.9em; margin-bottom:10px;">Ланцюг до бензопили VITALS</div>
+            <div style="display:flex; gap:8px; justify-content:center; flex-wrap:wrap;">
+                <a href="tel:+380964502734" style="background:#ff8c00; color:#1a1a1a; padding:6px 14px; border-radius:15px; text-decoration:none; font-size:0.8em; font-weight:700;">📞 Дзвінок</a>
+                <a href="viber://chat?number=%2B380964502734" style="background:#7360f2; color:#fff; padding:6px 14px; border-radius:15px; text-decoration:none; font-size:0.8em; font-weight:700;">💬 Viber</a>
+            </div>
+        </div>
+        <div style="background:#2d2d2d; border-radius:10px; padding:15px; width:200px; text-align:center; border:1px solid #444;">
+            <img src="FotoS.jpg" alt="Ланцюг (S-подібний)" style="width:100%; height:140px; object-fit:contain; margin-bottom:10px; border-radius:6px;" loading="lazy">
+            <div style="color:#fff; font-size:0.9em; margin-bottom:10px;">Ланцюг до бензопили STURMax</div>
             <div style="display:flex; gap:8px; justify-content:center; flex-wrap:wrap;">
                 <a href="tel:+380964502734" style="background:#ff8c00; color:#1a1a1a; padding:6px 14px; border-radius:15px; text-decoration:none; font-size:0.8em; font-weight:700;">📞 Дзвінок</a>
                 <a href="viber://chat?number=%2B380964502734" style="background:#7360f2; color:#fff; padding:6px 14px; border-radius:15px; text-decoration:none; font-size:0.8em; font-weight:700;">💬 Viber</a>
@@ -528,16 +579,7 @@
                 <span class="card-toggle">▼ Детальніше</span>
                 <div class="card-list">
                     <ul style="list-style:none; padding:0;">
-                        <li style="border-bottom:1px solid #333; padding:10px 0; display:block;">
-                            <img src="tool1.png" alt="ЗЕНІТ БПЛ52/2600" style="width:100%; height:120px; object-fit:contain; border-radius:6px; margin-bottom:8px; display:block;" loading="lazy">
-                          <div style="text-align:center;">
-                                <div style="color:#fff; font-size:0.85em; margin-bottom:6px;">🪚 ЗЕНІТ БПЛ52/2600 профі</div>
-                                <div style="display:flex; gap:8px; justify-content:center; flex-wrap:wrap;">
-                                    <a href="tel:+380964502734" style="display:inline-block; background:#ff8c00; color:#1a1a1a; padding:6px 14px; border-radius:15px; text-decoration:none; font-size:0.8em; font-weight:700;">📞 Дзвінок</a>
-                                    <a href="viber://chat?number=%2B380964502734" style="display:inline-block; background:#7360f2; color:#fff; padding:6px 14px; border-radius:15px; text-decoration:none; font-size:0.8em; font-weight:700;">💬 Viber</a>
-                                </div>
-                            </div> 
-                        </li>
+
                         <li style="border-bottom:1px solid #333; padding:10px 0; display:block;">
                             <img src="tool2.png" alt="OleoMac GSH40" style="width:100%; height:120px; object-fit:contain; border-radius:6px; margin-bottom:8px; display:block;" loading="lazy">
                           <div style="text-align:center;">
@@ -576,13 +618,7 @@
                                 <a href="tel:+380964502734" style="display:inline-block; background:#ff8c00; color:#1a1a1a; padding:6px 16px; border-radius:15px; text-decoration:none; font-size:0.8em; font-weight:700;">Дізнатись ціну</a>
                             </div>
                         </li>
-                        <li style="border-bottom:1px solid #333; padding:10px 0; display:block;">
-                            <img src="tool4.png" alt="FORTE MK 152" style="width:100%; height:120px; object-fit:contain; border-radius:6px; margin-bottom:8px; display:block;" loading="lazy">
-                            <div style="text-align:center;">
-                                <div style="color:#fff; font-size:0.85em; margin-bottom:6px;">🌿 FORTE MK 152</div>
-                                <a href="tel:+380964502734" style="display:inline-block; background:#ff8c00; color:#1a1a1a; padding:6px 16px; border-radius:15px; text-decoration:none; font-size:0.8em; font-weight:700;">Дізнатись ціну</a>
-                            </div>
-                        </li>
+
                         <li style="padding:10px 0; display:block;">
                             <img src="tool5.png" alt="OLEO-MAC Sparta 25" style="width:100%; height:120px; object-fit:contain; border-radius:6px; margin-bottom:8px; display:block;" loading="lazy">
                             <div style="text-align:center;">
@@ -711,13 +747,7 @@
                                 <a href="tel:+380964502734" style="display:inline-block; background:#ff8c00; color:#1a1a1a; padding:6px 16px; border-radius:15px; text-decoration:none; font-size:0.8em; font-weight:700;">Дізнатись ціну</a>
                             </div>
                         </li>
-                        <li style="border-bottom:1px solid #333; padding:10px 0; display:block;">
-                            <img src="tool18.png" alt="STURM інвертор-напівавтомат 350А" style="width:100%; height:120px; object-fit:contain; border-radius:6px; margin-bottom:8px; display:block;" loading="lazy">
-                            <div style="text-align:center;">
-                                <div style="color:#fff; font-size:0.85em; margin-bottom:6px;">⚡ STURM інвертор-напівавтомат 350А</div>
-                                <a href="tel:+380964502734" style="display:inline-block; background:#ff8c00; color:#1a1a1a; padding:6px 16px; border-radius:15px; text-decoration:none; font-size:0.8em; font-weight:700;">Дізнатись ціну</a>
-                            </div>
-                        </li>
+
                         <li style="padding:10px 0; display:block;">
                             <img src="tool19.png" alt="STURM інвертор 350А" style="width:100%; height:120px; object-fit:contain; border-radius:6px; margin-bottom:8px; display:block;" loading="lazy">
                             <div style="text-align:center;">
@@ -968,5 +998,28 @@ function createSparks() {
 createSparks();
 </script>
 <button onclick="window.scrollTo({top:0,behavior:'smooth'})" style="position:fixed; bottom:30px; left:20px;; z-index:9997; background:#333; color:#ff8c00; border:2px solid #ff8c00; width:45px; height:45px; border-radius:50%; font-size:1.3em; cursor:pointer; box-shadow:0 4px 15px rgba(0,0,0,0.4); transition:transform 0.2s;" onmouseover="this.style.transform='scale(1.1)'" onmouseout="this.style.transform='scale(1)'">▲</button>
+    <script>
+        (function() {
+            const container = document.createElement('div');
+            container.id = 'snow-container';
+            document.body.appendChild(container);
+
+            const isMobile = window.innerWidth < 768;
+            const count = isMobile ? 25 : 60;
+            const chars = ['❄', '❅', '❆', '•'];
+
+            for (let i = 0; i < count; i++) {
+                const flake = document.createElement('span');
+                flake.className = 'snowflake';
+                flake.textContent = chars[Math.floor(Math.random() * chars.length)];
+                flake.style.left = Math.random() * 100 + '%';
+                flake.style.fontSize = (Math.random() * 10 + 6) + 'px';
+                flake.style.animationDuration = (Math.random() * 8 + 6) + 's';
+                flake.style.animationDelay = (Math.random() * 10) + 's';
+                flake.style.opacity = (Math.random() * 0.5 + 0.4);
+                container.appendChild(flake);
+            }
+        })();
+    </script>
 </body>
 </html>
